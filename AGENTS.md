@@ -116,9 +116,21 @@ Commits](https://www.conventionalcommits.org/):
 - No feature development on `main` by default. On `main`, say so explicitly and
   wait for the user's confirmation before the first edit.
 - No commit for pure conversation or abandoned experiments; never force-push
-  with clear permission to do so.
+  without clear permission to do so.
+
+## Commands
+
+`make check` (format, lint, types), `make test` and `make build` are the only
+entry points. CI and the pre-push hook call the same targets, so change the
+`Makefile` rather than the workflow when a command changes. `make release` puts
+the release archives into `dist/`.
 
 ## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues, managed via the `gh` CLI. See
+`docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

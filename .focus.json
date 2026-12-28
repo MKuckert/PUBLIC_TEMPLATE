@@ -1,0 +1,16 @@
+{
+  "areas": [
+    {
+      "name": "supply chain",
+      "check": "New actions, permissions and secrets",
+      "level": "high",
+      "code": [".github/"]
+    },
+    {
+      "name": "agent setup",
+      "check": "No new permissions, no removed hooks",
+      "level": "high",
+      "code": [".claude/settings.json", ".claude/agents/", ".githooks/"]
+    }
+  ]
+}
