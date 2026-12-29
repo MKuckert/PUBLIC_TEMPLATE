@@ -56,3 +56,8 @@ dependencies:
     - ericlitman/open-pstack/plugins/pstack/skills/benchmark-checklist
     - ericlitman/open-pstack/plugins/pstack/skills/unslop
     - ericlitman/open-pstack/plugins/pstack/skills/technical-writing # needs unslop
+    # Trail of Bits licenses its skills under CC BY-SA 4.0. Keep the LICENSE files next to them.
+    - trailofbits/skills/plugins/open-sourcing/skills/open-sourcing
+    - trailofbits/skills/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor # npm, PyPI and Go; runs with uv
+    - getsentry/skills/skills/skill-scanner # runs with uv
+    - getsentry/skills/skills/agents-md
