@@ -3,7 +3,7 @@
 <!-- Delete after customizing -->
 ## Install
 
-In `apm.yml`, set `name` and, for harnesses other than Claude Code, `targets`. Delete the
+In `apm.yml`, set `name` and, for harnesses other than Claude Code and Pi, `targets`. Delete the
 skills the project does not need. Then install the rest with
 [APM](https://microsoft.github.io/apm/) (`brew install apm` or `pip install apm-cli`):
 
@@ -12,7 +12,8 @@ apm install
 ```
 
 Commit everything it writes, including `apm.lock.yaml` and the skills. The template has no
-lockfile on purpose, so a new repository starts with the current skills.
+lockfile on purpose, so a new repository starts with the current skills. CI fails until
+the lockfile is committed.
 
 `docs/agents/` holds the defaults: GitHub Issues, the five triage labels, one
 `GLOSSARY.md`. Invoke `/setup-matt-pocock-skills` with an agent only to change them.

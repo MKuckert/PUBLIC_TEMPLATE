@@ -1,6 +1,6 @@
 name: template
 version: 0.0.0
-targets: [claude]
+targets: [claude, pi]
 dependencies:
   apm:
     # Delete the skills this project does not use, then run `apm install`.
@@ -38,15 +38,12 @@ dependencies:
         # Work with agents and people
         - handoff
         - retro # needs writing-for-agents
-        - teach
         - wait-what
         - wizard
         - writing-for-agents
     - git: MKuckert/skills
       skills:
         - architecture-grill # needs grilling
-        - experiment-design # in German
-        - import-skill # only for repositories that maintain skills
         - issue-graph
         - more-code-review # needs code-review
         - pr-feedback
