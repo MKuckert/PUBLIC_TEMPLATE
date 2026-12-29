@@ -16,7 +16,7 @@ dependencies:
         # Shared building blocks, loaded by other skills
         - grilling
         - domain-modeling
-        - codebase-design # also needed by no-comments in .claude/skills/
+        - codebase-design # also needed by no-comments, which is part of this template
         # Clarify and plan
         - grill-me # needs grilling
         - grill-with-docs # needs grilling, domain-modeling
@@ -49,3 +49,10 @@ dependencies:
         - pr-feedback
         - project-setup-grill # needs grilling
         - standards-from-review # runs after pr-feedback
+    # From pstack, one skill per line. Do not install plugins/pstack itself: even with a
+    # `skills` list, it adds 27 agents and a session hook that starts its own workflow.
+    - ericlitman/open-pstack/plugins/pstack/skills/correct
+    - ericlitman/open-pstack/plugins/pstack/skills/blast-radius # uses unslop
+    - ericlitman/open-pstack/plugins/pstack/skills/benchmark-checklist
+    - ericlitman/open-pstack/plugins/pstack/skills/unslop
+    - ericlitman/open-pstack/plugins/pstack/skills/technical-writing # needs unslop
