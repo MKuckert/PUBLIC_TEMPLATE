@@ -1,0 +1,58 @@
+name: template
+version: 0.0.0
+targets: [claude, pi]
+dependencies:
+  apm:
+    # Delete the skills this project does not use, then run `apm install`.
+    # "needs" names the skills that a skill loads: keep those as well.
+    # APM skips unknown names without a warning, for example after an upstream rename.
+    # Keep `skills` even to install all of them (["*"]): without it, APM installs a
+    # repository with a plugin.json as a native plugin, which does not load in git worktrees.
+    - git: mattpocock/skills
+      skills:
+        # Setup and overview
+        - setup-matt-pocock-skills # configures docs/agents/, which this template already contains
+        - ask-matt # picks a skill for the situation, knows all of this repository's skills
+        # Shared building blocks, loaded by other skills
+        - grilling
+        - domain-modeling
+        - codebase-design # also needed by no-comments, which is part of this template
+        # Clarify and plan
+        - grill-me # needs grilling
+        - grill-with-docs # needs grilling, domain-modeling
+        - prototype
+        - research
+        - to-questionnaire
+        - to-spec
+        - to-tickets
+        - triage # needs grilling, domain-modeling
+        - wayfinder # needs grilling, domain-modeling, prototype, research
+        # Build and review
+        - implement # needs tdd, code-review
+        - implement-spec # needs tdd, code-review
+        - tdd # needs codebase-design
+        - diagnosing-bugs
+        - code-review
+        - pr
+        - improve-codebase-architecture # needs grilling, domain-modeling, codebase-design
+        # Work with agents and people
+        - handoff
+        - retro # needs writing-for-agents
+        - wait-what
+        - wizard
+        - writing-for-agents
+    - git: MKuckert/skills
+      skills:
+        - architecture-grill # needs grilling
+        - issue-graph
+        - more-code-review # needs code-review
+        - pr-feedback
+        - project-setup-grill # needs grilling
+        - standards-from-review # runs after pr-feedback
+    # From pstack, one skill per line. Do not install plugins/pstack itself: even with a
+    # `skills` list, it adds 27 agents and a session hook that starts its own workflow.
+    - ericlitman/open-pstack/plugins/pstack/skills/correct
+    - ericlitman/open-pstack/plugins/pstack/skills/blast-radius # uses unslop
+    - ericlitman/open-pstack/plugins/pstack/skills/benchmark-checklist
+    - ericlitman/open-pstack/plugins/pstack/skills/unslop
+    - ericlitman/open-pstack/plugins/pstack/skills/technical-writing # needs unslop
