@@ -3,9 +3,9 @@
 <!-- Delete after customizing -->
 ## Install
 
-Set `name` and, for harnesses other than Claude Code, `targets` in `apm.yml`. Then install
-the skills with [APM](https://microsoft.github.io/apm/) (`brew install apm` or
-`pip install apm-cli`):
+In `apm.yml`, set `name` and, for harnesses other than Claude Code, `targets`. Delete the
+skills the project does not need. Then install the rest with
+[APM](https://microsoft.github.io/apm/) (`brew install apm` or `pip install apm-cli`):
 
 ```
 apm install
