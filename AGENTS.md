@@ -45,6 +45,8 @@ Applies to every task. Be lazy, not careless: read the task and the code it touc
 - On `main`, say so and wait for the user's confirmation before the first edit.
 - Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): summary`, scope optional, summary ≤ 72 chars.
 - Types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `revert`, `ci`. Breaking changes: `!` or a `BREAKING CHANGE:` footer.
+- AI commits MUST end with one trailer naming the exact model that did the work: `Co-Authored-By: <model name and version> <vendor noreply address>`.
+- Do not add a second trailer if your harness already adds one. If you cannot tell your model, name the agent instead of guessing.
 - No commits for pure conversation or abandoned experiments.
 - Never force-push without clear permission.
 
