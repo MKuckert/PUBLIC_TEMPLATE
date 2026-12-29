@@ -10,7 +10,7 @@
       "name": "agent setup",
       "check": "No new permissions, no removed hooks",
       "level": "high",
-      "code": [".claude/settings.json", ".claude/agents/", ".githooks/"]
+      "code": [".claude/settings.json", ".claude/agents/", ".githooks/", "apm.*"]
     }
   ]
 }

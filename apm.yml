@@ -1,0 +1,11 @@
+name: template
+version: 0.0.0
+targets: [claude]
+dependencies:
+  apm:
+    # `skills` is required even for all of them: without it, APM installs a repository
+    # with a plugin.json as a native plugin, which does not load in git worktrees.
+    - git: mattpocock/skills
+      skills: ["*"]
+    - git: MKuckert/skills
+      skills: ["*"]

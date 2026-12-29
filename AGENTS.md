@@ -127,6 +127,10 @@ the release archives into `dist/`.
 
 ## Agent skills
 
+Third-party skills are declared in `apm.yml` and installed by APM. Never edit an
+installed skill (listed in `apm.lock.yaml`): change it at its source, then run
+`apm update`.
+
 ### Issue tracker
 
 Issues and specs live in GitHub Issues, managed via the `gh` CLI. See
